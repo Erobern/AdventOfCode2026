@@ -6,12 +6,12 @@ import static org.junit.jupiter.api.Assertions.assertEquals;
 public class Day4Test {
 
     @Test
-    void Day4Part1Example() {
+    void Part1Example() {
         assertEquals("31", Day4.Puzzle1("Day4.txt"));
     }
 
     @Test
-    void Day4Part2Example() {
+    void Part2Example() {
         assertEquals("16", Day4.Puzzle2("Day4.txt"));
     }
 }
