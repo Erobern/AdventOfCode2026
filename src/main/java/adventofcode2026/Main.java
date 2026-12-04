@@ -1,6 +1,6 @@
 package adventofcode2026;
 
-import adventofcode2026.solvers.Day3;
+import adventofcode2026.solvers.Day4;
 
 public class Main {
     public static void main(String[] args) {
@@ -10,7 +10,10 @@ public class Main {
 //        System.out.println("Day2/Puzzle1: " + Day2.Puzzle1("Day2.txt"));
 //        System.out.println("Day2/Puzzle2: " + Day2.Puzzle2("Day2.txt"));
 
-        System.out.println("Day3/Puzzle1: " + Day3.Puzzle1("Day3.txt"));
-        System.out.println("Day3/Puzzle2: " + Day3.Puzzle2("Day3.txt"));
+//        System.out.println("Day3/Puzzle1: " + Day3.Puzzle1("Day3.txt"));
+//        System.out.println("Day3/Puzzle2: " + Day3.Puzzle2("Day3.txt"));
+
+        System.out.println("Day4/Puzzle1: " + Day4.Puzzle1("Day4.txt")); // 7904
+        System.out.println("Day4/Puzzle2: " + Day4.Puzzle2("Day4.txt")); // 1613
     }
 }
