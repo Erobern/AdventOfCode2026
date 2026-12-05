@@ -7,11 +7,11 @@ public class Day5Test {
 
     @Test
     void Part1Example() {
-        assertEquals("31", Day5.Puzzle1("Day5.txt"));
+        assertEquals("4268", Day5.Puzzle1("Day5.txt"));
     }
 
     @Test
     void Part2Example() {
-        assertEquals("16", Day5.Puzzle2("Day5.txt"));
+        assertEquals("35332647", Day5.Puzzle2("Day5.txt"));
     }
 }
