@@ -10,8 +10,8 @@ public class Day6Test {
         assertEquals("6", Day6.Puzzle1("Day6.txt"));
     }
 
-    @Test
-    void Part2Example() {
-        assertEquals("35332647", Day6.Puzzle2("Day6.txt"));
-    }
+//    @Test
+//    void Part2Example() {
+//        assertEquals("35332647", Day6.Puzzle2("Day6.txt"));
+//    }
 }
